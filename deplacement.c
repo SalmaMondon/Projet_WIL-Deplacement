@@ -10,6 +10,7 @@ void ajusteAngle( float angle_cible){
     } 
 }
 
+//Structure pour renvoyer distance_x et distance_y
 typedef struct {
     float x;
     float y;
@@ -51,4 +52,20 @@ void deplacementAuto(int nb_images, float angle_cible, int surface, float ratio,
         // Fin de ligne : Le drone se déplace vers la ligne suivante 
         // sans faire demi-tour sur lui-même.
     }
+}
+
+void allerA(float x, float y){
+    //Fonction permettant au drone de se déplacer à des coordonnées données
+    //TODO
+}
+
+void prendrePhoto() {
+    //Fonction permettant de prendre la photo
+    //TODO
+}
+
+void tournerDrone(float angle) {
+    //Fonction permettant de tourner le drone (à droite ou à gauche en fonction
+    //du signe) de [angle]°
+    //TODO
 }
