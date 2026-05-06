@@ -22,7 +22,7 @@ DeuxFloats calculDistanceLigneColonne(int surface, float ratio, int nb_x, int nb
     // distance_x/y : écart entre les photos par ligne et par colone
     // Si surface carré, mettre ratio à 1
     DeuxFloats res;
-    float largeur = sqrt(surface/ratio);
+    float largeur = sqrtf(surface/ratio);
     float longueur = surface/largeur;
     float distance_x = largeur/(nb_x-1);
     float distance_y = largeur/(nb_y-1);
